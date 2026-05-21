@@ -13,3 +13,13 @@ PokeAPI를 사용해서 포켓몬 이름을 입력하면 기본 정보를 출력
 ## 사용 기술
 - Python
 - requests
+
+## 사용법
+- 라이브러리 설치
+```bat
+pip install requests
+```
+- 실행
+```bat
+python start.py
+```
